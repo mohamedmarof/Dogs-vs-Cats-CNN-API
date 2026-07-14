@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Model (استخدم Git LFS لو محتاج ترفعه)
+model/*.keras
+model/*.h5
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
